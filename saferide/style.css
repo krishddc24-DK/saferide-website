@@ -373,6 +373,7 @@ a:hover { color: var(--primary); }
 .form-status.error { background: #FDECEA; color: var(--danger); }
 .form-privacy { font-size: 14px; color: var(--muted); margin-top: 12px; }
 .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+[hidden] { display: none !important; }
 .inline-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
 .inline-form .form-group { flex: 1 1 240px; margin-bottom: 0; }
 
