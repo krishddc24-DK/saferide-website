@@ -177,6 +177,11 @@
       var btn = form.querySelector('.form-submit');
       if (CONFIG.FORM_ENDPOINT && window.location.protocol !== 'file:') {
         if (!navigator.onLine) { status.className = 'form-status error'; status.textContent = MSG.network; status.focus(); return; }
+        var subject = form.elements.subject;
+        if (subject && subject.getAttribute('data-subject-from')) {
+          var parts = subject.getAttribute('data-subject-from').split(',').map(function (n) { return val(form, n); }).filter(Boolean);
+          subject.value = [subject.defaultValue].concat(parts).join(' – ');
+        }
         var label = btn.textContent;
         btn.disabled = true;
         btn.textContent = 'Sending…';
