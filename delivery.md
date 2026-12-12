@@ -21,7 +21,7 @@
 - Body font used: Inter
 - Theme: light
 - Style mood: vibrant (gradient heroes, diagonal green strip, animated phone demo)
-- Logo: simplified SVG redraw from the poster. No original vector file was supplied; replace `assets/logo.svg` and the inline logo when one exists.
+- Logo: the supplied app-icon artwork, cut out onto a transparent background as PNG. No vector file was supplied; swap in an SVG if one becomes available.
 - Number of pages generated: 22
 - Total agents that contributed: 12
 
@@ -52,7 +52,8 @@
 | `go/app-store/index.html`, `go/google-play/index.html` | QR code landing pages that forward to the waitlist until launch |
 | `style.css` | Kavya's design system (34 KB) |
 | `shared.js` | Navigation, demo pause, form validation, cookie consent, deferred GA4 (12 KB) |
-| `assets/logo.svg`, `assets/favicon.svg` | Logo and browser-tab icon |
+| `assets/logo.png`, `assets/icon-192.png`, `assets/icon-512.png` | Logo (512px for structured data, 192px in header/footer and manifest) |
+| `favicon.ico`, `assets/favicon-96.png`, `assets/apple-touch-icon.png` | Browser-tab and home-screen icons |
 | `assets/og-image.png` | 1200x630 social share image |
 | `assets/qr/qr-app-store.svg` / `.png` | App Store QR code, SVG for the web and PNG for print |
 | `assets/qr/qr-google-play.svg` / `.png` | Google Play QR code, SVG for the web and PNG for print |
@@ -104,7 +105,6 @@
 |---|---|---|
 | `shared.js` | `FORM_ENDPOINT: ''` | Your form handler URL. Also add its domain to `form-action` in the CSP |
 | `shared.js` | `G-XXXXXXXXXX` | Your GA4 measurement ID. Analytics stays off until you do |
-| `index.html` | `REPLACE_WITH_SEARCH_CONSOLE_TOKEN` | Your Search Console verification token. Then submit `sitemap.xml` |
 | `contact.html` | Email, phone and address (labelled Placeholder) | Real contact details |
 | `privacy-policy.html` | Last-updated date, form provider, privacy contact | Real values, after legal review |
 | `passenger-agreement.html`, `driver-terms.html` | Placeholder notice | Full agreement text |

@@ -15,6 +15,9 @@ ErrorDocument 404 /404.html
   # AT LAUNCH: replace the target with the real store listing URL.
   RewriteRule ^go/app-store/?$ /index.html#waitlist [R=302,NE,L]
   RewriteRule ^go/google-play/?$ /index.html#waitlist [R=302,NE,L]
+
+  # Retired competitor comparison pages.
+  RewriteRule ^saferide-vs-(uber|didi|tripzy)\.html$ /rideshare-app-nz.html [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -24,7 +27,7 @@ ErrorDocument 404 /404.html
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
   Header always set Cross-Origin-Opener-Policy "same-origin"
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
 </IfModule>
 
 <IfModule mod_expires.c>

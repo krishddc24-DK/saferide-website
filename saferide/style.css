@@ -141,14 +141,8 @@ a:hover { color: var(--primary); }
 .navbar .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 72px; }
 .nav-logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 900; font-style: italic; font-size: 24px; letter-spacing: -0.03em; color: var(--primary); }
 .nav-logo:hover { color: var(--primary); }
-.nav-logo svg { width: 48px; height: auto; }
-.nav-logo .logo-ride { color: var(--secondary-dark); }
-.nav-logo svg .lg-car, .footer-logo svg .lg-car { fill: var(--primary); }
-.nav-logo svg .lg-win { fill: var(--white); }
-.lg-road { fill: var(--secondary); }
-.lg-road2 { fill: var(--secondary-dark); }
-.footer-logo svg .lg-car { fill: var(--white); }
-.footer-logo svg .lg-win { fill: var(--background-dark); }
+.nav-logo img { width: 48px; height: 48px; }
+.nav-logo .logo-ride { color: #1565D8; }
 .nav-links { display: flex; align-items: center; gap: 4px; list-style: none; padding: 0; }
 .nav-links a { display: block; padding: 10px 12px; border-radius: var(--radius-sm); color: var(--mid); font-weight: 600; font-size: 15px; text-decoration: none; }
 .nav-links a:hover { color: var(--primary); background: var(--primary-light); }
@@ -388,8 +382,8 @@ a:hover { color: var(--primary); }
 .footer-col h2, .footer-col h3 { color: var(--white); font-size: 16px; margin-bottom: 14px; }
 .footer-logo { display: inline-flex; align-items: center; gap: 10px; color: var(--white); font-weight: 900; font-style: italic; font-size: 24px; text-decoration: none; margin-bottom: 12px; }
 .footer-logo:hover { color: var(--white); }
-.footer-logo .logo-ride { color: #8DD67F; }
-.footer-logo svg { width: 44px; }
+.footer-logo .logo-ride { color: #6EC1FF; }
+.footer-logo img { width: 44px; height: 44px; }
 .footer-links { list-style: none; padding: 0; display: grid; gap: 8px; }
 .footer-links a { color: #C9D7E6; text-decoration: none; }
 .footer-links a:hover { color: var(--accent); text-decoration: underline; }
