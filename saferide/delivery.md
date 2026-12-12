@@ -2,7 +2,7 @@
 
 ## What Was Built
 
-- **Brand:** SafeRide, operated by Saferide Co, at www.saferide.co.nz
+- **Brand:** SafeRide, operated by SAFERIDE LIMITED, at www.saferide.co.nz
 - **Industry:** Ride-hailing / rideshare transport, New Zealand. Pre-launch, Wellington first.
 - **Purpose:** To explain the app beyond the store listing, collect waitlist sign-ups from riders and drivers, and rank for real search intent (Wellington rideshare, airport transfers, pre-booked rides, becoming a driver, app comparisons).
 - **Main user goal:** Join the waitlist (riders) or apply to drive (drivers). Every page has one primary action.
@@ -21,7 +21,7 @@
 - Body font used: Inter
 - Theme: light
 - Style mood: vibrant (gradient heroes, diagonal green strip, animated phone demo)
-- Logo: simplified SVG redraw from the poster. No original vector file was supplied; replace `assets/logo.svg` and the inline logo when one exists.
+- Logo: the supplied app-icon artwork, cut out onto a transparent background as PNG. No vector file was supplied; swap in an SVG if one becomes available.
 - Number of pages generated: 22
 - Total agents that contributed: 12
 
@@ -54,8 +54,9 @@
 | `404.html` | Not-found page (uses absolute paths; served by your host) |
 | `go/app-store/index.html`, `go/google-play/index.html` | QR code landing pages that forward to the waitlist until launch |
 | `style.css` | Kavya's design system (34 KB) |
-| `shared.js` | Navigation, demo pause, form validation, cookie consent, deferred GA4 (12 KB) |
-| `assets/logo.svg`, `assets/favicon.svg` | Logo and browser-tab icon |
+| `shared.js` | Navigation, demo pause, form validation and Netlify form sending |
+| `assets/logo.png`, `assets/icon-192.png`, `assets/icon-512.png` | Logo (512px for structured data, 192px in header/footer and manifest) |
+| `favicon.ico`, `assets/favicon-96.png`, `assets/apple-touch-icon.png` | Browser-tab and home-screen icons |
 | `assets/og-image.png` | 1200x630 social share image |
 | `assets/qr/qr-app-store.svg` / `.png` | App Store QR code, SVG for the web and PNG for print |
 | `assets/qr/qr-google-play.svg` / `.png` | Google Play QR code, SVG for the web and PNG for print |
@@ -81,7 +82,7 @@
 **Kiran (Security): ✅ Pass, posture 🟢 Good**
 - No XSS vectors, no secrets, no unsafe JavaScript.
 - Strict CSP with no `unsafe-inline`, tested with the site served under it: 0 violations.
-- Analytics loads only after consent.
+- No analytics or tracking cookies (removed to match the privacy policy).
 
 **Fixed during QA (round 1):** two contrast failures on dark backgrounds, mobile menu not receiving focus, a faint placeholder avatar, and a yellow focus ring that was hard to see on light backgrounds.
 
@@ -105,13 +106,8 @@
 
 | Where | Placeholder | Replace with |
 |---|---|---|
-| `shared.js` | `FORM_ENDPOINT: ''` | Your form handler URL. Also add its domain to `form-action` in the CSP |
-| `shared.js` | `G-XXXXXXXXXX` | Your GA4 measurement ID. Analytics stays off until you do |
-| `index.html` | `REPLACE_WITH_SEARCH_CONSOLE_TOKEN` | Your Search Console verification token. Then submit `sitemap.xml` |
-| `contact.html` | Email, phone and address (labelled Placeholder) | Real contact details |
-| `privacy-policy.html` | Last-updated date, form provider, privacy contact | Real values, after legal review |
 | `passenger-agreement.html`, `driver-terms.html` | Placeholder notice | Full agreement text |
-| `index.html` | Placeholder testimonials, stats and press | Real reviews (with permission) and real numbers only |
+| `index.html` | Reviews and stats (commented out in the "What you can count on" section) | Real reviews (with permission) and real numbers, then uncomment |
 | Store badges (all pages) | Generic icons with "Soon" pills | Official Apple and Google badge artwork at launch |
 
 **At app launch:** change the two `/go/` redirect targets (in `.htaccess` or `netlify.toml`, and in `go/*/index.html`) to the store listing URLs. Every QR code already printed will then open the right store. Also remove the "Soon" pills and the "Coming soon" top bar.
@@ -146,7 +142,7 @@
 1. **Connect the form handler and email tool:** route waitlist sign-ups into the email tool you'll use for launch, segmented by city and rider or driver. That segmentation is what makes the city pages pay off.
 2. **Replace placeholders with real proof:** collect 3 to 5 beta testimonials with permission and real waitlist and driver numbers, then swap them into the Home page.
 3. **Record a real demo:** a 15 to 30 second screen recording from the app can replace or sit beside the CSS phone mockup.
-4. **Measure the funnels:** once GA4 is on, track Join the waitlist and Apply to drive submissions per page and per QR code (`utm_source=qr`), and watch which SEO pages bring sign-ups.
+4. **Measure the funnels:** if analytics is added later (update the privacy policy, cookie notice and CSP first), track Join the waitlist and Apply to drive submissions per page and per QR code (`utm_source=qr`), and watch which SEO pages bring sign-ups.
 5. **Self-host the Inter font and run Lighthouse:** this removes the last third-party request before consent. Then run real Lighthouse, axe and VoiceOver checks on Home, Pricing and Drive.
 
 > Delivery document complete. Website package ready for handover.
