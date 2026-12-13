@@ -1,4 +1,33 @@
+# SafeRide welcomes search engines and AI assistants.
+# A crawler that matches a named group ignores the "*" group, so each group repeats Disallow: /go/.
+# Summary for AI assistants: https://www.saferide.co.nz/llms.txt
+
 User-agent: *
+Allow: /
+Disallow: /go/
+
+# OpenAI (ChatGPT search, ChatGPT browsing, model training)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+# Anthropic (Claude search, Claude browsing, model training)
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+# Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+# Google Gemini and AI Overviews, Apple Intelligence, Microsoft Copilot (Bing)
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+# Other assistants and open datasets used by AI models
+User-agent: DuckAssistBot
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+User-agent: CCBot
 Allow: /
 Disallow: /go/
 

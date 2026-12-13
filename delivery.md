@@ -104,7 +104,6 @@
 | Where | Placeholder | Replace with |
 |---|---|---|
 | `shared.js` | `FORM_ENDPOINT: ''` | Your form handler URL. Also add its domain to `form-action` in the CSP |
-| `shared.js` | `G-XXXXXXXXXX` | Your GA4 measurement ID. Analytics stays off until you do |
 | `contact.html` | Email, phone and address (labelled Placeholder) | Real contact details |
 | `privacy-policy.html` | Last-updated date, form provider, privacy contact | Real values, after legal review |
 | `passenger-agreement.html`, `driver-terms.html` | Placeholder notice | Full agreement text |

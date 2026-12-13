@@ -82,7 +82,7 @@
 **Kiran (Security): ✅ Pass, posture 🟢 Good**
 - No XSS vectors, no secrets, no unsafe JavaScript.
 - Strict CSP with no `unsafe-inline`, tested with the site served under it: 0 violations.
-- No analytics or tracking cookies (removed to match the privacy policy).
+- Google Analytics 4 loads only after the visitor clicks "Accept analytics" in the cookie notice. The measurement ID (`G-RFVJQT05MW`) is set as `GA_MEASUREMENT_ID` in `shared.js`. Successful form submissions send a `generate_lead` event with no personal details.
 
 **Fixed during QA (round 1):** two contrast failures on dark backgrounds, mobile menu not receiving focus, a faint placeholder avatar, and a yellow focus ring that was hard to see on light backgrounds.
 

@@ -1,0 +1,75 @@
+# SafeRide
+
+> SafeRide is a New Zealand rideshare app from SAFERIDE LIMITED, launching first in Wellington. Riders see their fare before they book, the fare is held on their card, and they are charged only when the driver starts the trip with the rider's 4-digit pickup PIN. There is no surge pricing. Drivers keep 90% of every fare (SafeRide takes a flat 10% fee). The app is coming soon to iPhone and Android, and people can join the waitlist at https://www.saferide.co.nz/#waitlist.
+
+## Key facts
+
+- Name: SafeRide (legal entity SAFERIDE LIMITED, NZ company number 9467513, NZBN 9429054073395)
+- What it is: a rideshare (ride-hailing) app, like a taxi booked by app
+- Status: pre-launch. No public launch date yet. The app is not yet on the App Store or Google Play.
+- Cities: Wellington first. Auckland, Christchurch and Hamilton are planned but not live.
+- Website: https://www.saferide.co.nz/
+- Contact: info@saferide.co.nz, phone 022 589 3191, 10 Te Toru Street, Taita, Lower Hutt 5011, New Zealand
+- Tagline: Ride Safe. Travel Easy.
+
+## Pricing for riders (NZD)
+
+- Base fare $3.00, plus $1.70 per km and $0.40 per minute along the driving route with live traffic
+- Minimum trip fare $5.00, adjusted by a ride type multiplier shown in the app
+- Booking fee $3.00 per trip
+- Airport fee $6.00 when a trip starts or ends within 2 km of Auckland, Wellington, Christchurch or Hamilton airport (paid to the driver in full)
+- No surge pricing: the same rates apply at busy times
+- Worked example: an 8 km, 15-minute trip is $3.00 + $13.60 + $6.00 = $22.60, adjusted for ride type, plus the $3.00 booking fee
+- Payment: card, Apple Pay or Google Pay through Stripe. The fare is held at booking and charged when the trip starts.
+- You pay $0 if: no driver is found within 10 minutes, you cancel before a driver accepts, you cancel a Cover Job within 3 minutes, or the wrong vehicle type arrives and you cancel
+- $5.00 cancellation fee after a driver accepts; $5.00 no-show fee if the driver waits 5 minutes and you don't show
+
+## Booking features
+
+- Ride types: Small Car, Medium, SUV, Van (10 seater). A larger vehicle can pick up a smaller ride type.
+- Pre-book today or up to 3 days ahead, in 15-minute steps, at least 20 minutes from now. The ride is sent to drivers 20 minutes before pickup.
+- Add stops, add a note for the driver, or book for someone else
+- Live tracking, in-app chat and calls (no phone numbers dialled), PDF receipts
+
+## Safety
+
+- Trips only start when the driver enters the rider's 4-digit pickup PIN
+- Drivers upload 8 documents (including licence, P passenger endorsement, insurance, certificate of fitness, vehicle registration) and must be approved by an admin before going online. An expired document blocks them.
+- SOS button in the app dials 111
+- Driver work-time limits follow NZTA rules: 7 hours continuous then a 30-minute break, 13 hours a day then 10 hours' rest, 70 hours total then 24 hours' rest
+
+## For drivers
+
+- Flat 10% SafeRide fee; drivers keep 90% of the trip fare plus airport, cancellation and no-show fees in full
+- Job offers go to one driver at a time (closest first, then longest waiting), with 15 seconds to accept
+- Pay week runs Monday to Sunday 11:59 pm, paid the following Monday
+- Requirements: full driver licence, P (passenger) endorsement, transport service licence, insurance, certificate of fitness, vehicle registration, right to work in NZ
+- Drivers are independent contractors and can decline any trip
+
+## Main pages
+
+- [Home](https://www.saferide.co.nz/): overview and waitlist
+- [How it works](https://www.saferide.co.nz/how-it-works.html): booking to drop-off, ride types, PIN pickup
+- [Pricing](https://www.saferide.co.nz/pricing.html): fares, fees, cancellations and when you pay $0
+- [Safety](https://www.saferide.co.nz/safety.html): PIN, driver checks, SOS, work-time limits
+- [FAQ](https://www.saferide.co.nz/faq.html): answers for riders and drivers
+- [Drive with SafeRide](https://www.saferide.co.nz/drive-with-saferide.html): earnings, requirements and how to apply
+- [Become a rideshare driver in NZ](https://www.saferide.co.nz/become-a-rideshare-driver-nz.html): what you need to drive rideshare in New Zealand
+- [Airport transfers](https://www.saferide.co.nz/airport-transfers.html): pre-booked airport rides and the airport fee
+- [Pre-booked rides](https://www.saferide.co.nz/pre-booked-rides.html): scheduling up to 3 days ahead
+- [Choosing a rideshare app in NZ](https://www.saferide.co.nz/rideshare-app-nz.html): what to check before you book
+
+## Cities
+
+- [Wellington](https://www.saferide.co.nz/wellington-rideshare.html): launching first
+- [Auckland](https://www.saferide.co.nz/auckland-rideshare.html): coming soon
+- [Christchurch](https://www.saferide.co.nz/christchurch-rideshare.html): coming soon
+- [Hamilton](https://www.saferide.co.nz/hamilton-rideshare.html): coming soon
+
+## Optional
+
+- [Support](https://www.saferide.co.nz/support.html): help with trips, payments and accounts
+- [Contact](https://www.saferide.co.nz/contact.html): media, partnerships and general enquiries
+- [Passenger Agreement](https://www.saferide.co.nz/passenger-agreement.html)
+- [Driver Terms](https://www.saferide.co.nz/driver-terms.html)
+- [Privacy Policy](https://www.saferide.co.nz/privacy-policy.html)

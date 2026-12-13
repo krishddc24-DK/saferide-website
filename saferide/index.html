@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SAFERIDE LIMITED", "brand": "SafeRide", "url": "https://www.saferide.co.nz/", "logo": "https://www.saferide.co.nz/assets/logo.png", "areaServed": "Wellington, New Zealand"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SafeRide", "operatingSystem": "iOS, Android", "applicationCategory": "TravelApplication", "publisher": {"@type": "Organization", "name": "SAFERIDE LIMITED"}, "url": "https://www.saferide.co.nz/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://www.saferide.co.nz/#organization", "name": "SAFERIDE LIMITED", "legalName": "SAFERIDE LIMITED", "alternateName": ["SafeRide", "SafeRide NZ"], "brand": {"@type": "Brand", "name": "SafeRide", "slogan": "Ride Safe. Travel Easy."}, "description": "SafeRide is a New Zealand rideshare app launching first in Wellington. Riders see their fare before they book and are charged only when the driver starts the trip with their 4-digit PIN. No surge pricing. Drivers keep 90% of every fare.", "url": "https://www.saferide.co.nz/", "logo": "https://www.saferide.co.nz/assets/logo.png", "email": "info@saferide.co.nz", "telephone": "+64 22 589 3191", "address": {"@type": "PostalAddress", "streetAddress": "10 Te Toru Street, Taita", "addressLocality": "Lower Hutt", "postalCode": "5011", "addressRegion": "Wellington", "addressCountry": "NZ"}, "identifier": [{"@type": "PropertyValue", "propertyID": "NZBN", "value": "9429054073395"}, {"@type": "PropertyValue", "propertyID": "NZ company number", "value": "9467513"}], "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "info@saferide.co.nz", "telephone": "+64 22 589 3191", "areaServed": "NZ", "availableLanguage": "en"}, "areaServed": {"@type": "City", "name": "Wellington", "containedInPlace": {"@type": "Country", "name": "New Zealand"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://www.saferide.co.nz/#website", "name": "SafeRide", "url": "https://www.saferide.co.nz/", "inLanguage": "en-NZ", "publisher": {"@id": "https://www.saferide.co.nz/#organization"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TaxiService", "name": "SafeRide rideshare", "description": "App-booked rideshare rides in Wellington, New Zealand, with upfront fares, pre-booking up to 3 days ahead, PIN-verified pickups and no surge pricing. Launching soon.", "provider": {"@id": "https://www.saferide.co.nz/#organization"}, "areaServed": {"@type": "City", "name": "Wellington", "containedInPlace": {"@type": "Country", "name": "New Zealand"}}, "url": "https://www.saferide.co.nz/pricing.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SafeRide", "description": "Rideshare app for New Zealand, launching in Wellington. See your fare before you book and pay only when the trip starts.", "operatingSystem": "iOS, Android", "applicationCategory": "TravelApplication", "publisher": {"@id": "https://www.saferide.co.nz/#organization"}, "url": "https://www.saferide.co.nz/"}</script>
 </head>
 <body data-page="SafeRide">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -219,10 +219,18 @@
         <li><a href="privacy-policy.html">Privacy Policy</a></li>
         <li><a href="passenger-agreement.html">Passenger Agreement</a></li>
         <li><a href="driver-terms.html">Driver Terms</a></li>
+        <li><button type="button" class="link-button" data-cookie-settings>Cookie settings</button></li>
       </ul>
     </div>
   </div>
 </footer>
+<section class="cookie-banner" aria-label="Cookie notice" data-cookie-banner hidden>
+  <p>We'd like to use Google Analytics cookies to see which pages help people most. They're off unless you say yes. Read our <a href="privacy-policy.html#p-cookies">Privacy Policy</a>.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn-primary" data-cookie-accept>Accept analytics</button>
+    <button type="button" class="btn-outline" data-cookie-decline>No thanks</button>
+  </div>
+</section>
 <script src="shared.js" defer></script>
 </body>
 </html>
